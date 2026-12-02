@@ -2,8 +2,7 @@
 
 ## Descripción
 
-Lúmina es una página web sencilla para una tienda ficticia
-de lámparas de pie.
+Lúmina es una página web sencilla lámparas
 
 La página presenta diferentes productos, reseñas de clientes
 y un formulario de contacto.
@@ -12,9 +11,9 @@ y un formulario de contacto.
 
 El proyecto está compuesto por:
 
-- `index.html` → Contiene la estructura y el contenido de la página.
-- `styles.css` → Contiene todos los estilos visuales y el diseño responsivo.
-- `README.md` → Explica brevemente el proyecto.
+- index.html → Contiene la estructura y el contenido de la página.
+- styles.css → Contiene todos los estilos visuales y el diseño responsivo.
+- README.md → Explica brevemente el proyecto.
 
 ## Características
 
