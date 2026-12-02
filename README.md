@@ -31,26 +31,6 @@ La página incluye:
 - Fondos con colores y degradados.
 - Header y Footer personalizados.
 
-## Formspree
-
-Para activar el formulario de contacto es necesario crear
-un formulario en Formspree y reemplazar en `index.html`:
-
-`https://formspree.io/f/TU_ID`
-
-por la dirección proporcionada por Formspree.
-
-## Cómo modificar la página
-
-Los textos de los productos, precios, reseñas y títulos
-pueden modificarse directamente desde `index.html`.
-
-Los colores, tamaños, espacios y diseño pueden modificarse
-desde `styles.css`.
-
-Las imágenes utilizadas en los productos también pueden
-reemplazarse por imágenes propias.
-
 ## Tecnologías utilizadas
 
 - HTML5
